@@ -1,0 +1,42 @@
+=== grep -E '^(ID|ID_LIKE)=' /etc/os-release ===
+ID="rhel"
+ID_LIKE="centos fedora"
+=== command -v apt dnf rpm dpkg ===
+/usr/bin/dnf
+/usr/bin/rpm
+=== dnf info openssh-server ===
+Updating Subscription Management repositories.
+Last metadata expiration check: 1:22:50 ago on Sun 06 Dec 2026 08:57:58 AM EST.
+Installed Packages
+Name         : openssh-server
+Version      : 9.9p1
+Release      : 33.el10_3
+Architecture : x86_64
+Size         : 1.5 M
+Source       : openssh-9.9p1-33.el10_3.src.rpm
+Repository   : @System
+From repo    : anaconda
+Summary      : An open source SSH server daemon
+URL          : http://www.openssh.com/portable.html
+License      : BSD-3-Clause AND BSD-2-Clause AND ISC AND SSH-OpenSSH AND ssh-keyscan AND snprintf AND LicenseRef-Fedora-Public-Domain AND X11-distribute-modifications-variant
+Description  : OpenSSH is a free version of SSH (Secure SHell), a program for logging
+             : into and executing commands on a remote machine. This package contains
+             : the secure shell daemon (sshd). The sshd daemon allows SSH clients to
+             : securely connect to your SSH server.
+
+Available Packages
+Name         : openssh-server
+Version      : 9.9p1
+Release      : 34.el10_3
+Architecture : x86_64
+Size         : 561 k
+Source       : openssh-9.9p1-34.el10_3.src.rpm
+Repository   : rhel-10-for-x86_64-baseos-rpms
+Summary      : An open source SSH server daemon
+URL          : http://www.openssh.com/portable.html
+License      : BSD-3-Clause AND BSD-2-Clause AND ISC AND SSH-OpenSSH AND ssh-keyscan AND snprintf AND LicenseRef-Fedora-Public-Domain AND X11-distribute-modifications-variant
+Description  : OpenSSH is a free version of SSH (Secure SHell), a program for logging
+             : into and executing commands on a remote machine. This package contains
+             : the secure shell daemon (sshd). The sshd daemon allows SSH clients to
+             : securely connect to your SSH server.
+

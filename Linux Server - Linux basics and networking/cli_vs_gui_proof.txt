@@ -1,0 +1,10 @@
+===tty===
+/dev/tty3
+===echo $XDG_SESSION_TYPE ===
+tty
+===mkdir -p ~/kirana_branches/{ahmedabad,surat,rajkot} ===
+===ls -l ~/kirana_branches ===
+total 0
+drwxr-xr-x. 2 neo neo 6 Dec  6 10:42 ahmedabad
+drwxr-xr-x. 2 neo neo 6 Dec  6 10:42 rajkot
+drwxr-xr-x. 2 neo neo 6 Dec  6 10:42 surat
