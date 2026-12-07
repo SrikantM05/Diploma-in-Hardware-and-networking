@@ -1,0 +1,10 @@
+uid=1001(ca_audit01) gid=1003(ca_audit01) groups=1003(ca_audit01),1001(audit)
+uid=1002(ca_tax01) gid=1004(ca_tax01) groups=1004(ca_tax01),1002(tax)
+uid=1003(ca_tax02) gid=1005(ca_tax02) groups=1005(ca_tax02),1002(tax)
+audit:x:1001:ca_audit01
+tax:x:1002:ca_tax01,ca_tax02
+caadmin:x:1000:1000:caadmin:/home/caadmin:/bin/bash
+sshd:x:983:65534:sshd user:/run/sshd:/usr/sbin/nologin
+ca_audit01:x:1001:1003::/home/ca_audit01:/bin/bash
+ca_tax01:x:1002:1004::/home/ca_tax01:/bin/bash
+ca_tax02:x:1003:1005::/home/ca_tax02:/bin/bash
