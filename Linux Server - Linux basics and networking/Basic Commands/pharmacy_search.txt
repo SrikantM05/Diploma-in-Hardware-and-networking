@@ -1,0 +1,15 @@
+$ grep -rn paracetamol ~/pharmacy
+/home/neo/pharmacy/stock/inventory.txt:1:paracetamol 500mg stock: 120 boxes
+/home/neo/pharmacy/stock/inventory.txt:2:paracetamol reorder level: 40
+/home/neo/pharmacy/reports/bill_003_checked.txt:3:paracetamol sold today: 15
+/home/neo/pharmacy/archive/bill_001.txt:3:archived bill includes paracetamol
+$ find ~/pharmacy -name "bill_*"
+/home/neo/pharmacy/reports/bill_003_checked.txt
+/home/neo/pharmacy/archive/bill_001.txt
+/home/neo/pharmacy/archive/bill_002.txt
+$ wc -l ~/pharmacy/archive/bill_001.txt
+3 /home/neo/pharmacy/archive/bill_001.txt
+$ head -n 1 ~/pharmacy/archive/bill_002.txt
+bill no.2
+$ tail -n 1 ~/pharmacy/archive/bill_002.txt
+this is a test for bill02

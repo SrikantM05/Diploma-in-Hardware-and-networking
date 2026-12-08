@@ -1,0 +1,11 @@
+/home/neo/pharmacy/archive:
+total 8
+-rw-r--r--. 1 neo neo 36 Dec  8 10:05 bill_001.txt
+-rw-r--r--. 1 neo neo 36 Dec  8 10:05 bill_002.txt
+
+/home/neo/pharmacy/billing:
+total 0
+
+/home/neo/pharmacy/reports:
+total 4
+-rw-r--r--. 1 neo neo 36 Dec  8 09:53 bill_003_checked.txt

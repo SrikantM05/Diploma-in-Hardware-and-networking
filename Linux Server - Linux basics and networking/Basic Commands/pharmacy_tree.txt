@@ -1,0 +1,16 @@
+/home/neo/pharmacy:
+archive
+billing
+reports
+stock
+
+/home/neo/pharmacy/archive:
+
+/home/neo/pharmacy/billing:
+bill_001.txt
+bill_002.txt
+bill_003.txt
+
+/home/neo/pharmacy/reports:
+
+/home/neo/pharmacy/stock:
